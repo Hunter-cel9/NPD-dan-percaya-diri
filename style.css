@@ -1,0 +1,45 @@
+.isi-judul{
+  font-family:Bebas-Neue;
+  padding:5px;
+  background-color:#94bf28;
+  color:#ffffff;
+  border-top-style:groove;
+  border-radius: 9px;
+  border-bottom:groove;
+  border-width:5px;
+}
+body{
+  background: linear-gradient(to bottom,black 0%,white 50%,transparent 50%),linear-gradient(to right,black,white)
+}
+#isi{
+  padding:5px;
+  font-family:Cormorant Garamond;
+  font-size:larger;
+  line-height:25px;
+  word-spacing:5px;
+}
+.isi-1{
+  background-color:#ffffff;
+  padding:10px;
+}
+.isi-2{
+  background-color:#ffffff;
+  padding:10px;
+}
+
+.isi-3{
+  background-color:#ffffff;
+  padding:10px;
+}
+
+.isi-4{
+  background-color:#ffffff;
+  padding:10px;
+}
+.akhir{
+  font-family:Google-Sans-Flex;
+  background-color:antiquewhite
+}
+.selesai{
+  background-color:rgb(148, 145, 145);
+}
